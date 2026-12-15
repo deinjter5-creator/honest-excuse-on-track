@@ -20,7 +20,8 @@ const line =
   "would be braver.";
 
 // The gate takes UTF-8 text of 1 to 280 characters; fail loudly rather
-// than ship a line the judge never sees.
+// than ship a line the judge never sees. Checked again at submit time
+// (15 Dec) when the entry was finally bundled: still 147 characters.
 if (line.trim().length === 0 || line.length > 280) {
   throw new Error(`line out of gate range: ${line.length} characters`);
 }
